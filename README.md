@@ -20,6 +20,18 @@ description: "A sample application you can use to follow along with Tutorial: De
 This is an ASP.NET Core application that you can use to follow along with the tutorial at 
 [Tutorial: Deploy an ASP.NET Core and Azure SQL Database app to Azure App Service](https://learn.microsoft.com/azure/app-service/tutorial-dotnetcore-sqldb-app) or by using the [Azure Developer CLI (azd)](https://learn.microsoft.com/azure/developer/azure-developer-cli/overview) according to the instructions below.
 
+## 📘 Deployment Guide
+
+**For comprehensive deployment instructions, see [DEPLOYMENT.md](DEPLOYMENT.md)**
+
+The deployment guide covers:
+- Quick deployment with Azure Developer CLI (azd) - **Recommended**
+- Manual deployment to Azure App Service
+- Local development setup
+- Environment configuration
+- Database migrations
+- Troubleshooting common issues
+
 ## Run the sample
 
 This project has a [dev container configuration](.devcontainer/), which makes it easier to develop apps locally, deploy them to Azure, and monitor them. The easiest way to run this sample application is inside a GitHub codespace. Follow these steps:
